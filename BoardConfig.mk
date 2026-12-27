@@ -143,6 +143,10 @@ DEVICE_MANIFEST_FILE := $(DEVICE_PATH)/recovery/root/vendor/etc/vintf/manifest.x
 # Sepolicy
 BOARD_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy
 
+
+# OTA
+TARGET_OTA_ASSERT_DEVICE := FroggerPro,froggerpro
+
 # Device/recovery options belong in BoardConfig so AERA's Make/Soong bridge
 # sees the same values. Do not inherit them as PRODUCT_* configuration.
 include $(DEVICE_PATH)/aera.mk
